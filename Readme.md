@@ -1,6 +1,5 @@
-Aqui está uma proposta de **README.md** profissional, estruturada para destacar o valor estratégico e técnico deste ecossistema de aprendizado sobre Engenharia de Dados.
+LINK: https://notebooklm.google.com/notebook/3c770e08-fbe0-4bf3-8356-8a056a082b26?authuser=2
 
----
 
 # 🚀 Data Engineering Knowledge Hub - Notebook LM
 
